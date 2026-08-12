@@ -1,0 +1,4 @@
+# Google OAuth credentials and tokens (never commit these)
+gcp-oauth.keys.json
+*.credentials.json
+.config/google-tasks-mcp/
