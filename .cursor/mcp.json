@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "google-tasks": {
+      "command": "npx",
+      "args": ["-y", "@scottie-will/google-tasks-mcp"],
+      "env": {
+        "GOOGLE_OAUTH_CREDENTIALS": "${env:GOOGLE_OAUTH_CREDENTIALS}"
+      }
+    }
+  }
+}
