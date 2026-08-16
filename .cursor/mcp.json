@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "FIA-MCP": {
+      "url": "https://mcp.fyers.in/mcp",
+      "headers": {
+        "Authorization": "${env:FIA_TOKEN}"
+      }
+    }
+  }
+}
